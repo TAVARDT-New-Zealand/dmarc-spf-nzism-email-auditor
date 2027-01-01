@@ -104,4 +104,4 @@ Yes, set `strict: "true"` to fail builds scoring below 80/100.
 
 Distributed under the MIT Licence. See [LICENSE](LICENSE).
 
-© 2026 TAVARDT.
+© 2027 TAVARDT.
